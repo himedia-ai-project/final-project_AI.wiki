@@ -1,1 +1,2 @@
-Welcome to the final-project_AI wiki!
+1. [프로젝트 소개](01_프로젝트-소개)
+2. [코드 컨벤션](02_코드-컨벤션)
